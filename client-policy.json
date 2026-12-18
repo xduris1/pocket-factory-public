@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "packageName": "com.questionable_engineering.pocket_factory",
-  "minimumVersionCode": 2026124190,
-  "minimumVersionName": "0.2.77",
-  "sourceCommit": "a98aa2050692d0cc451dfb11a24ae97fcd45eff0",
-  "aabSha256": "511581755c3bc961d19f57af431083fdc9372da9c06f1391aa822f9fbfbadb92"
+  "minimumVersionCode": 2026124386,
+  "minimumVersionName": "0.2.78",
+  "sourceCommit": "c9c7999bdf9e89b54bcec0b4ebd4d5cce6b9e958",
+  "aabSha256": "f4531bfd5fe79d6364c26f64966bc4da7957eb72b97ee7847d3e7e5bebfaa519"
 }
